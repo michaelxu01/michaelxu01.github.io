@@ -1,0 +1,7 @@
+{{ define "main" }}
+  {{ partial "profile.html" . }}
+  <section id="about" class="prose-section">
+    {{ .Content }}
+  </section>
+  {{ partial "publications.html" . }}
+{{ end }}

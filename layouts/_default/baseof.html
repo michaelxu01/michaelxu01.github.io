@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="{{ site.LanguageCode }}">
+<head>
+  {{- partial "head.html" . }}
+</head>
+<body class="bg-neutral-50 text-zinc-800 dark:bg-zinc-900 dark:text-zinc-300">
+  {{ partial "nav.html" . }}
+  <main class="mx-auto max-w-3xl px-5 pt-24 pb-16">
+    {{- block "main" . }}{{ end }}
+  </main>
+  {{ partial "footer.html" . }}
+  {{- with resources.Get "js/site.js" | minify | fingerprint }}
+  <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+  {{- end }}
+</body>
+</html>

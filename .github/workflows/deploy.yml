@@ -19,15 +19,24 @@ jobs:
     runs-on: ubuntu-latest
     env:
       HUGO_VERSION: 0.156.0
+      TAILWIND_VERSION: 4.3.5
+      TAILWIND_SHA256: e47695cee3f0d90623a91f3939b08bdee610eb5ad99340adff9d4145b284d6cc
     steps:
       - name: Install Hugo
         run: |
           curl -sSLo hugo.deb "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb"
           sudo dpkg -i hugo.deb
+      - name: Install Tailwind CSS (pinned, checksum-verified)
+        run: |
+          curl -sSLo tailwindcss "https://github.com/tailwindlabs/tailwindcss/releases/download/v${TAILWIND_VERSION}/tailwindcss-linux-x64"
+          echo "${TAILWIND_SHA256}  tailwindcss" | sha256sum -c -
+          chmod +x tailwindcss && sudo mv tailwindcss /usr/local/bin/
       - uses: actions/checkout@v7
       - id: pages
         uses: actions/configure-pages@v6
-      - name: Build
+      - name: Build CSS
+        run: make css
+      - name: Build site
         run: hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
       - uses: actions/upload-pages-artifact@v5
         with:

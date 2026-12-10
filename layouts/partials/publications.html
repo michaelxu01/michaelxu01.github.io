@@ -1,0 +1,65 @@
+{{- with site.Data.publications }}
+<section id="publications">
+  <h2>Publications</h2>
+  <p class="mt-0 mb-6 text-sm text-zinc-500">
+    {{- $equal := false }}
+    {{- range . }}{{ range .authors }}{{ if .equal }}{{ $equal = true }}{{ end }}{{ end }}{{ end }}
+    {{- if $equal }}<sup>*</sup> Equal contribution · {{ end -}}
+    <a href="{{ "publications.bib" | relURL }}" download>Download all (BibTeX)</a>
+  </p>
+
+  {{- $year := "" }}
+  {{- range . }}
+  {{- if ne .date $year }}
+  {{- if $year }}</ol>{{ end }}
+  <h3 class="year">{{ .date }}</h3>
+  <ol class="pubs">
+  {{- $year = .date }}
+  {{- end }}
+    <li class="pub">
+      {{- with .image }}
+      <img src="{{ . | relURL }}" alt="" loading="lazy" class="pub-image">
+      {{- end }}
+      <div class="min-w-0">
+        <a class="pub-title" href="{{ .pdf }}">{{ .title }}</a>
+        <div class="pub-authors">
+          {{- $n := len .authors }}
+          {{- range $i, $a := .authors }}
+          {{- if $a.me }}<strong>{{ end }}{{ $a.name }}{{ if $a.equal }}<sup>*</sup>{{ end }}{{ if $a.me }}</strong>{{ end }}
+          {{- if lt (add $i 1) $n }}, {{ end }}
+          {{- end }}
+        </div>
+        <div class="pub-venue">{{ with .journal }}<em>{{ . }}</em>, {{ end }}{{ .date }}</div>
+        {{- with .description }}<p class="pub-description">{{ . }}</p>{{ end }}
+        <div class="pub-actions">
+          {{- if .citation }}
+          <button type="button" data-dialog="cite-{{ .key | anchorize }}">Cite</button>
+          {{- end }}
+          {{- range .links }}
+          <a href="{{ .url }}">{{ .name }}</a>
+          {{- end }}
+        </div>
+        {{- with .abstract }}
+        <details class="pub-abstract">
+          <summary>Abstract</summary>
+          <p>{{ . }}</p>
+        </details>
+        {{- end }}
+      </div>
+      {{- if .citation }}
+      <dialog id="cite-{{ .key | anchorize }}" class="cite-dialog" aria-label="Citation">
+        <div class="cite-dialog-body">
+          <div class="mb-3 flex items-center justify-between gap-4">
+            <span class="font-bold">Cite</span>
+            <form method="dialog"><button aria-label="Close" class="close">✕</button></form>
+          </div>
+          <pre><code>{{ .citation }}</code></pre>
+          <button type="button" class="copy" data-copy>Copy to clipboard</button>
+        </div>
+      </dialog>
+      {{- end }}
+    </li>
+  {{- end }}
+  </ol>
+</section>
+{{- end }}

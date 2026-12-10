@@ -1,0 +1,15 @@
+{{- $person := dict
+  "@context" "https://schema.org"
+  "@type" "Person"
+  "name" site.Params.author.name
+  "url" site.Home.Permalink
+  "description" site.Params.description
+-}}
+{{- with .Params.position }}{{ $person = merge $person (dict "jobTitle" .) }}{{ end }}
+{{- with .Params.affiliation }}{{ $person = merge $person (dict "affiliation" (dict "@type" "Organization" "name" .)) }}{{ end }}
+{{- with partial "photo.html" . }}{{ $person = merge $person (dict "image" (.Resize "480x jpg q82").Permalink) }}{{ end }}
+{{- with site.Params.links }}
+  {{- $urls := slice }}{{ range . }}{{ if hasPrefix .url "http" }}{{ $urls = $urls | append .url }}{{ end }}{{ end }}
+  {{- with $urls }}{{ $person = merge $person (dict "sameAs" .) }}{{ end }}
+{{- end }}
+<script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>

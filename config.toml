@@ -1,47 +1,24 @@
 baseURL = "https://michaelxu01.github.io/"
 languageCode = "en-us"
 title = "Michael Xu"
-theme = "hugo-astatine-theme"
 
 # Single-page site: no blog, tags, categories or RSS pages.
-disableKinds = ["taxonomy", "term", "RSS"]
-
-[markup.highlight]
-    codeFences = true
-    style = "native"
-
-[services.rss]
-    limit = 10
-
-[pagination]
-    pagerSize = 10
-
-[permalinks]
-    post = "/:slug/"
-    page = "/:slug/"
-
-[[menu.main]]
-    name = "About"
-    url = "/"
-    weight = 10
+disableKinds = ["taxonomy", "term", "RSS", "section"]
 
 [[menu.main]]
     name = "Publications"
     url = "/#publications"
-    weight = 30
+    weight = 10
 
 [params]
     description = "Materials scientist working on electron microscopy and ptychography"
-    authorName = "Michael Xu"
+
+    # Profile photo, in assets/ so Hugo can resize it (any size is fine).
+    photo = "img/profile.jpg"
+    photoAlt = "Michael Xu at a scanning transmission electron microscope"
 
     [params.author]
         name = "Michael Xu"
-
-    [params.imgname]
-        name = "img/profile_tem.jpg"
-        alt = "Profile picture"
-
-    blogrss = false
 
     # Links shown under your name (and used as schema.org sameAs).
     # Uncomment and fill in the ones you want.
@@ -60,6 +37,3 @@ disableKinds = ["taxonomy", "term", "RSS"]
     # [[params.links]]
     #     name = "CV"
     #     url = "/cv.pdf"   # put the file at static/cv.pdf
-
-[sitemap]
-    filename = "sitemap.xml"
