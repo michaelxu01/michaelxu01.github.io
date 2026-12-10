@@ -151,13 +151,15 @@ def clean(text):
 def parse_authors(author_str, me_names):
     authors = []
     for raw in re.split(r"\s+and\s+", author_str, flags=re.I):
-        raw = raw.strip().replace("*", "")
+        raw = raw.strip()
+        equal = "*" in raw  # co-first / equal-contribution marker
+        raw = raw.replace("*", "")
         me = any(m.lower() in raw.lower() for m in me_names)
         name = raw
         if "," in name:
             last, first = (p.strip() for p in name.split(",", 1))
             name = f"{first} {last}"
-        authors.append({"name": clean(name), "me": me})
+        authors.append({"name": clean(name), "me": me, "equal": equal})
     return authors
 
 
@@ -193,9 +195,13 @@ def main():
             "pdf": f.get("pdf", "").strip() or (f"https://doi.org/{doi}" if doi else ""),
             "image": ex.get("image", ""),
             "description": ex.get("description", ""),
+            "abstract": re.sub(r"^Abstract\s*", "", get("abstract")),
             "citation": render_citation(e),
             "links": links,
         })
+
+    # Newest first; Python's sort is stable, so same-year entries keep bib order.
+    pubs.sort(key=lambda p: int(p["date"]) if p["date"].isdigit() else 0, reverse=True)
 
     OUT.write_text(json.dumps(pubs, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Wrote {len(pubs)} publication(s) to {OUT.relative_to(ROOT)}")

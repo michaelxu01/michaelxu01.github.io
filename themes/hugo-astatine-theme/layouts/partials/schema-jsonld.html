@@ -42,15 +42,8 @@
   "url": "{{ .Site.BaseURL }}",
   "image": "{{ .Site.BaseURL }}{{ strings.TrimPrefix "/" .Site.Params.imgname.name }}",
   "description": "{{ .Site.Params.description }}"
-  {{- with .Site.Params.sameas }},
-  "sameAs": ["{{ . }}"
-    {{- if $.Site.Params.Twitter.Name }},
-    "https://twitter.com/{{ $.Site.Params.Twitter.Name }}"
-    {{- end }}
-    {{- if (and $.Site.Params.Mastodon.Name $.Site.Params.Mastodon.Host) }},
-    "https://{{ $.Site.Params.Mastodon.Host }}/{{ $.Site.Params.Mastodon.Name }}"
-    {{- end }}
-  ]
+  {{- with .Site.Params.links }},
+  "sameAs": [{{ range $i, $l := . }}{{ if $i }}, {{ end }}{{ $l.url }}{{ end }}]
   {{- end }}
 }
 </script>

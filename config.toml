@@ -3,6 +3,9 @@ languageCode = "en-us"
 title = "Michael Xu"
 theme = "hugo-astatine-theme"
 
+# Single-page site: no blog, tags, categories or RSS pages.
+disableKinds = ["taxonomy", "term", "RSS"]
+
 [markup.highlight]
     codeFences = true
     style = "native"
@@ -20,7 +23,12 @@ theme = "hugo-astatine-theme"
 [[menu.main]]
     name = "About"
     url = "/"
-    weight = -160
+    weight = 10
+
+[[menu.main]]
+    name = "Publications"
+    url = "/#publications"
+    weight = 30
 
 [params]
     description = "Materials scientist working on electron microscopy and ptychography"
@@ -34,6 +42,24 @@ theme = "hugo-astatine-theme"
         alt = "Profile picture"
 
     blogrss = false
+
+    # Links shown under your name (and used as schema.org sameAs).
+    # Uncomment and fill in the ones you want.
+    [[params.links]]
+        name = "GitHub"
+        url = "https://github.com/michaelxu01"
+    # [[params.links]]
+    #     name = "Google Scholar"
+    #     url = "https://scholar.google.com/citations?user=XXXXXXX"
+    # [[params.links]]
+    #     name = "ORCID"
+    #     url = "https://orcid.org/0000-0000-0000-0000"
+    # [[params.links]]
+    #     name = "LinkedIn"
+    #     url = "https://www.linkedin.com/in/XXXXXXX"
+    # [[params.links]]
+    #     name = "CV"
+    #     url = "/cv.pdf"   # put the file at static/cv.pdf
 
 [sitemap]
     filename = "sitemap.xml"

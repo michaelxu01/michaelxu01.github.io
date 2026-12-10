@@ -12,40 +12,32 @@
      document.body.style.paddingRight = "";
      document.querySelector("nav").style.paddingRight = "";
  }
- var list = document.getElementsByClassName("open-modal");
- for (let item of list) {
-     var id = item.attributes["data-target"].textContent;
-     var modWin = document.getElementById(id);
-     var closeButton = document.getElementById(id.replace("open", "close"));
-
+ // `const` inside the loop gives each button its own modal (with `var`,
+ // every Cite button opened the last publication's modal).
+ for (const item of document.getElementsByClassName("open-modal")) {
+     const id = item.dataset.target;
+     const modWin = document.getElementById(id);
+     const closeButton = document.getElementById(id.replace("open", "close"));
+     if (!modWin || !closeButton) continue;
      item.addEventListener('click', (e) => { e.stopPropagation(); openModal(modWin); });
      closeButton.addEventListener('click', (e) => { e.stopPropagation(); closeModal(modWin); });
-     // Close when clicking the backdrop (not the inner content box)
      modWin.addEventListener('click', (e) => { if (e.target === modWin) closeModal(modWin); });
  }
- var clipboardCopyButtons = document.getElementsByClassName("modal-copy-citation");
- for (let button of clipboardCopyButtons) {
-     let citation_id = button.id.replace("#copy-", "");
-     let citation_text = document.getElementById(citation_id);
-     button.addEventListener('click', function (clicked) {
-        return function () {
-            if (!clicked) {
-                var last = this.innerHTML;
-                navigator.clipboard
-                         .writeText(citation_text.innerHTML)
-                         .then(() => {
-                             this.innerHTML = "Copied!";
-                             this.disabled = true;
-                         },
-                               () => {this.innerHTML = "Error copying!";});
-                clicked = true;
-                setTimeout(function () {
-                    this.innerHTML = last;
-                    this.disabled = false;
-                    clicked = false;
-                }.bind(this), 1000);
-            }
-        };
-     }(false), this);
+ document.addEventListener('keydown', (e) => {
+     if (e.key !== 'Escape') return;
+     for (const win of document.querySelectorAll('.modal-window:not(.hidden)')) closeModal(win);
+ });
+ for (const button of document.getElementsByClassName("modal-copy-citation")) {
+     const citation = document.getElementById(button.id.replace("#copy-", ""));
+     const label = button.textContent;
+     button.addEventListener('click', () => {
+         if (button.disabled) return;
+         // textContent, not innerHTML: innerHTML would copy "&amp;" etc.
+         navigator.clipboard.writeText(citation.textContent).then(
+             () => { button.textContent = "Copied!"; },
+             () => { button.textContent = "Error copying!"; });
+         button.disabled = true;
+         setTimeout(() => { button.textContent = label; button.disabled = false; }, 1000);
+     });
  }
 </script>

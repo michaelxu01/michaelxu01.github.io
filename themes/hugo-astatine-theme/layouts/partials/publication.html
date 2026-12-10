@@ -2,25 +2,23 @@
             my-1.5 p-2.5 rounded bg-slate-200 dark:bg-slate-700 box-border
             leading-tight justify-around" id="{{anchorize .title}}"
      itemscope itemtype="http://schema.org/ScholarlyArticle">
+    {{- with .image }}
     <div class="pub-image basis-40 grow-0 shrink" itemprop="image"
-
          itemscope itemtype="http://schema.org/ImageObject">
-        <img alt="{{ .title }} paper illustration"
-             itemprop="url" src="{{ .image }}"
+        <img alt="{{ $.title }} paper illustration"
+             itemprop="url" src="{{ . | relURL }}" loading="lazy"
              class="w-full"/>
     </div>
+    {{- end }}
     <div class="publication grow shrink-2 basis-3/4 my-1.5 mx-2">
-        {{ range $author_index, $author_val := .authors }}
-        {{ if $author_val.me }}
-        <b>
-        {{ end }}
-            <span itemprop="author">{{- $author_val.name -}}</span>
-            {{- /* Add comma if not last author */ -}}
-            {{- if le $author_index (len .) -}},{{- end -}}
-        {{ if $author_val.me }}
-        </b>
-        {{ end }}
-        {{ end }}
+        {{- $n := len .authors }}
+        {{- range $i, $a := .authors }}
+        {{- if $a.me }}<b>{{ end -}}
+        <span itemprop="author">{{ $a.name }}</span>
+        {{- if $a.equal }}<sup title="Equal contribution">*</sup>{{ end -}}
+        {{- if $a.me }}</b>{{ end -}}
+        {{- if lt (add $i 1) $n }}, {{ end -}}
+        {{- end }}
         <br>
         <b>
             <a href="{{ .pdf }}">
@@ -39,6 +37,12 @@
         {{- with .description -}}
         <div itemprop="description" class="pub-description text-sm my-1.5">{{ . }}</div>
         {{- end -}}
+        {{- with .abstract }}
+        <details class="pub-abstract text-sm my-1.5">
+            <summary class="cursor-pointer select-none text-neutral-600 dark:text-neutral-400">Abstract</summary>
+            <p itemprop="abstract" class="mt-2 mb-0 leading-normal">{{ . }}</p>
+        </details>
+        {{- end }}
         <div class="pub-link-wrapper mt-3 text-sm">
             {{- if .citation -}}
             <span class="publication-link cursor-pointer

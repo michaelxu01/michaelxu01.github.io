@@ -8,9 +8,7 @@ personal_title: "Postdoctoral Research Associate"
 address:
   -
     name: Massachusetts Institute of Technology
-    street: Cambridge, MA
-    postal_code: "02139"
-    locality: USA
+    street: Cambridge, MA, USA
 
 
 ---

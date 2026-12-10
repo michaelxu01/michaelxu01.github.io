@@ -5,47 +5,58 @@
     "authors": [
       {
         "name": "S Mohadeseh Taheri-Mousavi",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Michael Xu",
-        "me": true
+        "me": true,
+        "equal": false
       },
       {
         "name": "Florian Hengsbach",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Clay Houser",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Zhaoxuan Ge",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Benjamin Glaser",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Shaolou Wei",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Mirko Schaper",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "James M LeBeau",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Greg B Olson",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "A John Hart",
-        "me": false
+        "me": false,
+        "equal": false
       }
     ],
     "journal": "Adv. Mater.",
@@ -53,6 +64,7 @@
     "pdf": "https://doi.org/10.1002/adma.202509507",
     "image": "",
     "description": "",
+    "abstract": "Additively manufactured aluminum (Al) alloys with high strength have broad industrial applications. Strength promotion necessitates a high-volume fraction of small, closely spaced precipitates to effectively impede dislocation motion. Here, it is shown that for certain compositions in the Al-Er-Zr-Y-Yb-Ni alloy class, L12-Al3M phases, the primary strength contributor, can initially precipitate as submicron-scale (≈100 nm) metastable ternary phases under the rapid solidification of powder bed additive manufacturing; yet the subsequent coarsening-resistant L12-Al3M phases that precipitate during heat treatment remain at the nanometer scale, imparting high strength. A candidate alloy is designed using hybrid calculation of phase diagrams (CALPHAD)-based integrated computational materials engineering (ICME) and Bayesian optimization algorithms. Powder is manufactured for this alloy and is additively manufactured into crack-free macroscale specimens with a strength that is five-fold that of the equivalent cast alloy and comparable to wrought Al 7075. After aging at 400 °C for 8 h, the room-temperature tensile strength reaches 395 MPa, which is 50% stronger than the best-known benchmark printable Al alloy. This integrated computational-experimental workflow shows the considerable potential to exploit rapid solidification in additive manufacturing to design alloys with commercially deployable properties.",
     "citation": "@article{Taheri-Mousavi2025-fa,\n  title = {Additively manufacturable high-strength aluminum alloys with\n               coarsening-resistant microstructures achieved via rapid\n               solidification},\n  author = {Taheri-Mousavi, S Mohadeseh and Xu, Michael and Hengsbach,\n               Florian and Houser, Clay and Ge, Zhaoxuan and Glaser, Benjamin\n               and Wei, Shaolou and Schaper, Mirko and LeBeau, James M and\n               Olson, Greg B and Hart, A John},\n  journal = {Adv. Mater.},\n  publisher = {Wiley},\n  number = {e09507},\n  pages = {e09507},\n  abstract = {Additively manufactured aluminum (Al) alloys with high strength\n               have broad industrial applications. Strength promotion\n               necessitates a high-volume fraction of small, closely spaced\n               precipitates to effectively impede dislocation motion. Here, it\n               is shown that for certain compositions in the Al-Er-Zr-Y-Yb-Ni\n               alloy class, L12-Al3M phases, the primary strength contributor,\n               can initially precipitate as submicron-scale ($\\approx{}$100 nm)\n               metastable ternary phases under the rapid solidification of\n               powder bed additive manufacturing; yet the subsequent\n               coarsening-resistant L12-Al3M phases that precipitate during heat\n               treatment remain at the nanometer scale, imparting high strength.\n               A candidate alloy is designed using hybrid calculation of phase\n               diagrams (CALPHAD)-based integrated computational materials\n               engineering (ICME) and Bayesian optimization algorithms. Powder\n               is manufactured for this alloy and is additively manufactured\n               into crack-free macroscale specimens with a strength that is\n               five-fold that of the equivalent cast alloy and comparable to\n               wrought Al 7075. After aging at 400 \\textdegree{}C for 8 h, the\n               room-temperature tensile strength reaches 395 MPa, which is 50\\%\n               stronger than the best-known benchmark printable Al alloy. This\n               integrated computational-experimental workflow shows the\n               considerable potential to exploit rapid solidification in\n               additive manufacturing to design alloys with commercially\n               deployable properties.},\n  month = {2~October},\n  year = {2025},\n  doi = {10.1002/adma.202509507}\n}",
     "links": []
   },
@@ -62,43 +74,53 @@
     "authors": [
       {
         "name": "Menglin Zhu",
-        "me": false
+        "me": false,
+        "equal": true
       },
       {
         "name": "Michael Xu",
-        "me": true
+        "me": true,
+        "equal": true
       },
       {
         "name": "Yu Yun",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Liyan Wu",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Or Shafir",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Colin Gilgenbach",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Lane W Martin",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Ilya Grinberg",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Jonathan E Spanier",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "James M LeBeau",
-        "me": false
+        "me": false,
+        "equal": false
       }
     ],
     "journal": "ACS Nano",
@@ -106,6 +128,7 @@
     "pdf": "https://doi.org/10.1021/acsnano.4c14833",
     "image": "",
     "description": "",
+    "abstract": "Switchable order parameters in ferroic materials are essential for functional electronic devices, yet disruptions of the ordering can take the form of planar boundaries or defects that exhibit distinct properties from the bulk, such as electrical (polar) or magnetic (spin) response. Characterizing the structure of these boundaries is challenging due to their confined size and three-dimensional (3D) nature. Here, a chemical antiphase boundary in the highly ordered double perovskite Pb2MgWO6 is investigated using multislice electron ptychography. The boundary is revealed to be inclined along the electron beam direction with a finite width of chemical intermixing. Additionally, regions at and near the boundary exhibit antiferroelectric-like displacements, contrasting with the predominantly paraelectric matrix. Spatial statistics and density functional theory (DFT) calculations further indicate that despite their higher energy, chemical antiphase boundaries (APBs) form due to kinetic constraints during growth, with extended antiferroelectric-like distortions induced by the chemically frustrated environment in the proximity of the boundary. The three-dimensional imaging reveals the interplay between local chemistry and the polar environment, elucidating the role of antiphase boundaries and their associated confined structural distortions and offering opportunities for engineering ferroic thin films.",
     "citation": "@article{Zhu2025-vw,\n  title = {Insights into chemical and structural order at planar defects in\n               {Pb2MgWO6} using multislice electron ptychography},\n  author = {Zhu*, Menglin and Xu*, Michael and Yun, Yu and Wu, Liyan and\n               Shafir, Or and Gilgenbach, Colin and Martin, Lane W and Grinberg,\n               Ilya and Spanier, Jonathan E and LeBeau, James M},\n  journal = {ACS Nano},\n  publisher = {American Chemical Society},\n  abstract = {Switchable order parameters in ferroic materials are essential\n               for functional electronic devices, yet disruptions of the\n               ordering can take the form of planar boundaries or defects that\n               exhibit distinct properties from the bulk, such as electrical\n               (polar) or magnetic (spin) response. Characterizing the structure\n               of these boundaries is challenging due to their confined size and\n               three-dimensional (3D) nature. Here, a chemical antiphase\n               boundary in the highly ordered double perovskite Pb2MgWO6 is\n               investigated using multislice electron ptychography. The boundary\n               is revealed to be inclined along the electron beam direction with\n               a finite width of chemical intermixing. Additionally, regions at\n               and near the boundary exhibit antiferroelectric-like\n               displacements, contrasting with the predominantly paraelectric\n               matrix. Spatial statistics and density functional theory (DFT)\n               calculations further indicate that despite their higher energy,\n               chemical antiphase boundaries (APBs) form due to kinetic\n               constraints during growth, with extended antiferroelectric-like\n               distortions induced by the chemically frustrated environment in\n               the proximity of the boundary. The three-dimensional imaging\n               reveals the interplay between local chemistry and the polar\n               environment, elucidating the role of antiphase boundaries and\n               their associated confined structural distortions and offering\n               opportunities for engineering ferroic thin films.},\n  month = {27~January},\n  year = {2025},\n  doi = {10.1021/acsnano.4c14833}\n}",
     "links": []
   },
@@ -115,23 +138,28 @@
     "authors": [
       {
         "name": "Michael Xu",
-        "me": true
+        "me": true,
+        "equal": false
       },
       {
         "name": "Kevin Ye",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Ida Sadeghi",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "R Jaramillo",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "James M LeBeau",
-        "me": false
+        "me": false,
+        "equal": false
       }
     ],
     "journal": "J. Vac. Sci. Technol. A",
@@ -139,150 +167,8 @@
     "pdf": "https://doi.org/10.1116/6.0004010",
     "image": "",
     "description": "",
+    "abstract": "Understanding and controlling the growth of chalcogenide perovskite thin films through interface design is important for tailoring film properties. Here, the film and interface structure of BaZr(S,Se)3 thin films grown on LaAlO3 by molecular beam epitaxy and postgrowth anion exchange is resolved using aberration-corrected scanning transmission electron microscopy. Epitaxial films are achieved from self-assembly of an interface ``buffer'' layer, which accommodates the large film/substrate lattice mismatch of nearly 40% for the alloy film studied here. The self-assembled buffer layer, occurring for both the as-grown sulfide and post-selenization alloy films, is shown to have rock-salt-like atomic stacking akin to a Ruddlesden–Popper phase. These results provide insights into oxide-chalcogenide heteroepitaxial film growth, illustrating a process that yields relaxed, crystalline, epitaxial chalcogenide perovskite films that support ongoing studies of optoelectronic and device properties.",
     "citation": "@article{Xu2024-xe,\n  title = {Atomic structure of self-buffered {BaZr}({S}, Se)3 epitaxial thin\n               film interfaces},\n  author = {Xu, Michael and Ye, Kevin and Sadeghi, Ida and Jaramillo, R and\n               LeBeau, James M},\n  journal = {J. Vac. Sci. Technol. A},\n  publisher = {American Vacuum Society},\n  volume = {42},\n  number = {6},\n  pages = {063207},\n  abstract = {Understanding and controlling the growth of chalcogenide\n               perovskite thin films through interface design is important for\n               tailoring film properties. Here, the film and interface structure\n               of BaZr(S,Se)3 thin films grown on LaAlO3 by molecular beam\n               epitaxy and postgrowth anion exchange is resolved using\n               aberration-corrected scanning transmission electron microscopy.\n               Epitaxial films are achieved from self-assembly of an interface\n               ``buffer'' layer, which accommodates the large film/substrate\n               lattice mismatch of nearly 40\\% for the alloy film studied here.\n               The self-assembled buffer layer, occurring for both the as-grown\n               sulfide and post-selenization alloy films, is shown to have\n               rock-salt-like atomic stacking akin to a Ruddlesden--Popper\n               phase. These results provide insights into oxide-chalcogenide\n               heteroepitaxial film growth, illustrating a process that yields\n               relaxed, crystalline, epitaxial chalcogenide perovskite films\n               that support ongoing studies of optoelectronic and device\n               properties.},\n  month = {1~December},\n  year = {2024},\n  doi = {10.1116/6.0004010}\n}",
-    "links": []
-  },
-  {
-    "key": "Wei2021-yl",
-    "title": "Tuning mechanical metastability in FeMnCo medium entropy alloys and a peek into deformable hexagonal close-packed martensite",
-    "authors": [
-      {
-        "name": "Shaolou Wei",
-        "me": false
-      },
-      {
-        "name": "Michael Xu",
-        "me": true
-      },
-      {
-        "name": "James M LeBeau",
-        "me": false
-      },
-      {
-        "name": "Cemal Cem Tasan",
-        "me": false
-      }
-    ],
-    "journal": "Appl. Phys. Lett.",
-    "date": "2021",
-    "pdf": "https://doi.org/10.1063/5.0079981",
-    "image": "",
-    "description": "",
-    "citation": "@article{Wei2021-yl,\n  title = {Tuning mechanical metastability in {FeMnCo} medium entropy alloys\n               and a peek into deformable hexagonal close-packed martensite},\n  author = {Wei, Shaolou and Xu, Michael and LeBeau, James M and Tasan, Cemal\n               Cem},\n  journal = {Appl. Phys. Lett.},\n  publisher = {AIP Publishing},\n  volume = {119},\n  number = {26},\n  pages = {261905},\n  abstract = {We report here the compositional dependency of face-centered\n               cubic (FCC) to hexagonal close-packed (HCP) martensitic\n               transformation in FeMnCo medium entropy alloys (MEAs) and\n               insights into the underlying transformation mechanisms. To this\n               end, we designed MEAs with the same Fe-to-Mn ratio and explored\n               the phase stability therein. Higher Co content was found to\n               facilitate the FCC-HCP transformation kinetics. In situ electron\n               backscatter diffraction studies underpinned an FCC-HCP-(new)FCC\n               transformation chain and its underlying atomistic mechanisms were\n               directly explored via aberration-corrected scanning transmission\n               electron microscopy.},\n  month = {27~December},\n  year = {2021},\n  doi = {10.1063/5.0079981}\n}",
-    "links": []
-  },
-  {
-    "key": "Boebinger2017-gj",
-    "title": "Distinct nanoscale reaction pathways in a sulfide material for sodium and lithium batteries",
-    "authors": [
-      {
-        "name": "Matthew G Boebinger",
-        "me": false
-      },
-      {
-        "name": "Michael Xu",
-        "me": true
-      },
-      {
-        "name": "Xuetian Ma",
-        "me": false
-      },
-      {
-        "name": "Hailong Chen",
-        "me": false
-      },
-      {
-        "name": "Raymond R Unocic",
-        "me": false
-      },
-      {
-        "name": "Matthew T McDowell",
-        "me": false
-      }
-    ],
-    "journal": "J. Mater. Chem. A Mater. Energy Sustain.",
-    "date": "2017",
-    "pdf": "https://doi.org/10.1039/c6ta09195d",
-    "image": "",
-    "description": "",
-    "citation": "@article{Boebinger2017-gj,\n  title = {Distinct nanoscale reaction pathways in a sulfide material for\n               sodium and lithium batteries},\n  author = {Boebinger, Matthew G and Xu, Michael and Ma, Xuetian and Chen,\n               Hailong and Unocic, Raymond R and McDowell, Matthew T},\n  journal = {J. Mater. Chem. A Mater. Energy Sustain.},\n  publisher = {Royal Society of Chemistry (RSC)},\n  volume = {5},\n  number = {23},\n  pages = {11701--11709},\n  abstract = {Copper sulfide is found to exhibit excellent cycle life in Na-ion\n               batteries, and multiscale in situ techniques (TEM and X-ray\n               diffraction) are used to reveal unique aspects of the\n               electrochemical reaction of sodium with this material.},\n  year = {2017},\n  doi = {10.1039/c6ta09195d}\n}",
-    "links": []
-  },
-  {
-    "key": "Boebinger2018-ok",
-    "title": "Avoiding fracture in a conversion battery material through reaction with larger ions",
-    "authors": [
-      {
-        "name": "Matthew G Boebinger",
-        "me": false
-      },
-      {
-        "name": "David Yeh",
-        "me": false
-      },
-      {
-        "name": "Michael Xu",
-        "me": true
-      },
-      {
-        "name": "B Casey Miles",
-        "me": false
-      },
-      {
-        "name": "Baolin Wang",
-        "me": false
-      },
-      {
-        "name": "Marc Papakyriakou",
-        "me": false
-      },
-      {
-        "name": "John A Lewis",
-        "me": false
-      },
-      {
-        "name": "Neha P Kondekar",
-        "me": false
-      },
-      {
-        "name": "Francisco Javier Quintero Cortes",
-        "me": false
-      },
-      {
-        "name": "Sooyeon Hwang",
-        "me": false
-      },
-      {
-        "name": "Xiahan Sang",
-        "me": false
-      },
-      {
-        "name": "Dong Su",
-        "me": false
-      },
-      {
-        "name": "Raymond R Unocic",
-        "me": false
-      },
-      {
-        "name": "Shuman Xia",
-        "me": false
-      },
-      {
-        "name": "Ting Zhu",
-        "me": false
-      },
-      {
-        "name": "Matthew T McDowell",
-        "me": false
-      }
-    ],
-    "journal": "Joule",
-    "date": "2018",
-    "pdf": "https://doi.org/10.1016/j.joule.2018.05.015",
-    "image": "",
-    "description": "",
-    "citation": "@article{Boebinger2018-ok,\n  title = {Avoiding fracture in a conversion battery material through\n               reaction with larger ions},\n  author = {Boebinger, Matthew G and Yeh, David and Xu, Michael and Miles, B\n               Casey and Wang, Baolin and Papakyriakou, Marc and Lewis, John A\n               and Kondekar, Neha P and Cortes, Francisco Javier Quintero and\n               Hwang, Sooyeon and Sang, Xiahan and Su, Dong and Unocic, Raymond\n               R and Xia, Shuman and Zhu, Ting and McDowell, Matthew T},\n  journal = {Joule},\n  publisher = {Elsevier BV},\n  volume = {2},\n  number = {9},\n  pages = {1783--1799},\n  month = {September},\n  year = {2018},\n  doi = {10.1016/j.joule.2018.05.015}\n}",
     "links": []
   },
   {
@@ -291,79 +177,98 @@
     "authors": [
       {
         "name": "Hao Pan",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Menglin Zhu",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Ella Banyas",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Louis Alaerts",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Megha Acharya",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Hongrui Zhang",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Jiyeob Kim",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Xianzhe Chen",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Xiaoxi Huang",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Michael Xu",
-        "me": true
+        "me": true,
+        "equal": false
       },
       {
         "name": "Isaac Harris",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Zishen Tian",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Francesco Ricci",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Brendan Hanrahan",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Jonathan E Spanier",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Geoffroy Hautier",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "James M LeBeau",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Jeffrey B Neaton",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Lane W Martin",
-        "me": false
+        "me": false,
+        "equal": false
       }
     ],
     "journal": "Nat. Mater.",
@@ -371,6 +276,7 @@
     "pdf": "https://doi.org/10.1038/s41563-024-01907-y",
     "image": "",
     "description": "",
+    "abstract": "Thin-film materials with large electromechanical responses are fundamental enablers of next-generation micro-/nano-electromechanical applications. Conventional electromechanical materials (for example, ferroelectrics and relaxors), however, exhibit severely degraded responses when scaled down to submicrometre-thick films due to substrate constraints (clamping). This limitation is overcome, and substantial electromechanical responses in antiferroelectric thin films are achieved through an unconventional coupling of the field-induced antiferroelectric-to-ferroelectric phase transition and the substrate constraints. A detilting of the oxygen octahedra and lattice-volume expansion in all dimensions are observed commensurate with the phase transition using operando electron microscopy, such that the in-plane clamping further enhances the out-of-plane expansion, as rationalized using first-principles calculations. In turn, a non-traditional thickness scaling is realized wherein an electromechanical strain (1.7%) is produced from a model antiferroelectric PbZrO3 film that is just 100 nm thick. The high performance and understanding of the mechanism provide a promising pathway to develop high-performance micro-/nano-electromechanical systems.",
     "citation": "@article{Pan2024-fr,\n  title = {Clamping enables enhanced electromechanical responses in\n               antiferroelectric thin films},\n  author = {Pan, Hao and Zhu, Menglin and Banyas, Ella and Alaerts, Louis and\n               Acharya, Megha and Zhang, Hongrui and Kim, Jiyeob and Chen,\n               Xianzhe and Huang, Xiaoxi and Xu, Michael and Harris, Isaac and\n               Tian, Zishen and Ricci, Francesco and Hanrahan, Brendan and\n               Spanier, Jonathan E and Hautier, Geoffroy and LeBeau, James M and\n               Neaton, Jeffrey B and Martin, Lane W},\n  journal = {Nat. Mater.},\n  publisher = {Springer Science and Business Media LLC},\n  volume = {23},\n  number = {7},\n  pages = {944--950},\n  abstract = {Thin-film materials with large electromechanical responses are\n               fundamental enablers of next-generation\n               micro-/nano-electromechanical applications. Conventional\n               electromechanical materials (for example, ferroelectrics and\n               relaxors), however, exhibit severely degraded responses when\n               scaled down to submicrometre-thick films due to substrate\n               constraints (clamping). This limitation is overcome, and\n               substantial electromechanical responses in antiferroelectric thin\n               films are achieved through an unconventional coupling of the\n               field-induced antiferroelectric-to-ferroelectric phase transition\n               and the substrate constraints. A detilting of the oxygen\n               octahedra and lattice-volume expansion in all dimensions are\n               observed commensurate with the phase transition using operando\n               electron microscopy, such that the in-plane clamping further\n               enhances the out-of-plane expansion, as rationalized using\n               first-principles calculations. In turn, a non-traditional\n               thickness scaling is realized wherein an electromechanical strain\n               (1.7\\%) is produced from a model antiferroelectric PbZrO3 film\n               that is just 100 nm thick. The high performance and understanding\n               of the mechanism provide a promising pathway to develop\n               high-performance micro-/nano-electromechanical systems.},\n  month = {July},\n  year = {2024},\n  doi = {10.1038/s41563-024-01907-y}\n}",
     "links": []
   },
@@ -380,39 +286,48 @@
     "authors": [
       {
         "name": "Kevin Ye",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Ida Sadeghi",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Michael Xu",
-        "me": true
+        "me": true,
+        "equal": false
       },
       {
         "name": "Jack Van Sambeek",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Tao Cai",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Jessica Dong",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Rishabh Kothari",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "James M LeBeau",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "R Jaramillo",
-        "me": false
+        "me": false,
+        "equal": false
       }
     ],
     "journal": "Adv. Funct. Mater.",
@@ -420,6 +335,7 @@
     "pdf": "https://doi.org/10.1002/adfm.202405135",
     "image": "",
     "description": "",
+    "abstract": "The synthesis of BaZr(S,Se)3 chalcogenide perovskite alloys is demonstrated by selenization of BaZrS3 thin films. The anion-exchange process produces films with tunable composition and band gap without changing the orthorhombic perovskite crystal structure or the film microstructure. The direct band gap is tunable between 1.5 and 1.9 eV. The alloy films made in this way feature one-hundred-times stronger photoconductive response and a lower density of extended defects, compared to alloy films made by direct growth. The perovskite structure is stable in high-selenium-content thin films with and without epitaxy. The manufacturing-compatible process of selenization in H2Se gas may spur the development of chalcogenide perovskite solar cell technology.",
     "citation": "@article{Ye2024-va,\n  title = {A processing route to chalcogenide perovskites alloys with\n               tunable band gap via anion exchange},\n  author = {Ye, Kevin and Sadeghi, Ida and Xu, Michael and Van Sambeek, Jack\n               and Cai, Tao and Dong, Jessica and Kothari, Rishabh and LeBeau,\n               James M and Jaramillo, R},\n  journal = {Adv. Funct. Mater.},\n  publisher = {Wiley},\n  pages = {2405135},\n  abstract = {AbstractThe synthesis of BaZr(S,Se)3 chalcogenide perovskite\n               alloys is demonstrated by selenization of BaZrS3 thin films. The\n               anion-exchange process produces films with tunable composition\n               and band gap without changing the orthorhombic perovskite crystal\n               structure or the film microstructure. The direct band gap is\n               tunable between 1.5 and 1.9 eV. The alloy films made in this way\n               feature one-hundred-times stronger photoconductive response and a\n               lower density of extended defects, compared to alloy films made\n               by direct growth. The perovskite structure is stable in\n               high-selenium-content thin films with and without epitaxy. The\n               manufacturing-compatible process of selenization in H2Se gas may\n               spur the development of chalcogenide perovskite solar cell\n               technology.},\n  month = {28~May},\n  year = {2024},\n  doi = {10.1002/adfm.202405135}\n}",
     "links": []
   },
@@ -429,15 +345,18 @@
     "authors": [
       {
         "name": "Dennis S Kim",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Michael Xu",
-        "me": true
+        "me": true,
+        "equal": false
       },
       {
         "name": "James M LeBeau",
-        "me": false
+        "me": false,
+        "equal": false
       }
     ],
     "journal": "Phys. Rev. Lett.",
@@ -445,77 +364,8 @@
     "pdf": "https://doi.org/10.1103/PhysRevLett.132.086301",
     "image": "",
     "description": "",
+    "abstract": "Electron thermal diffuse scattering is shown to be sensitive to subtle changes in atomic vibrations and shows promise in assessing lattice dynamics at nanometer resolution. Here, we demonstrate that machine-learned interatomic potentials (MLIPs) and path-integral molecular dynamics can accurately capture the potential energy landscape and lattice dynamics needed to describe electron thermal diffuse scattering. Using SrTiO₃ as a test bed at cryogenic and room temperatures, we compare electron thermal diffuse scattering simulations using different approximations to incorporate thermal motion. Only when the simulations are based on quantum mechanically accurate MLIPs in combination with path-integral molecular dynamics that include nuclear quantum effects is there excellent agreement with experiments.",
     "citation": "@article{Kim2024-kq,\n  title = {Modeling temperature-dependent electron thermal diffuse\n               scattering via machine-learned interatomic potentials and\n               path-integral molecular dynamics},\n  author = {Kim, Dennis S and Xu, Michael and LeBeau, James M},\n  journal = {Phys. Rev. Lett.},\n  publisher = {American Physical Society (APS)},\n  volume = {132},\n  number = {8},\n  pages = {086301},\n  abstract = {Electron thermal diffuse scattering is shown to be sensitive to\n               subtle changes in atomic vibrations and shows promise in\n               assessing lattice dynamics at nanometer resolution. Here, we\n               demonstrate that machine-learned interatomic potentials (MLIPs)\n               and path-integral molecular dynamics can accurately capture the\n               potential energy landscape and lattice dynamics needed to\n               describe electron thermal diffuse scattering. Using SrTiO\\_{3} as\n               a test bed at cryogenic and room temperatures, we compare\n               electron thermal diffuse scattering simulations using different\n               approximations to incorporate thermal motion. Only when the\n               simulations are based on quantum mechanically accurate MLIPs in\n               combination with path-integral molecular dynamics that include\n               nuclear quantum effects is there excellent agreement with\n               experiments.},\n  month = {23~February},\n  year = {2024},\n  doi = {10.1103/PhysRevLett.132.086301}\n}",
-    "links": []
-  },
-  {
-    "key": "Xu2022-os",
-    "title": "Towards augmented microscopy with reinforcement learning-enhanced workflows",
-    "authors": [
-      {
-        "name": "Michael Xu",
-        "me": true
-      },
-      {
-        "name": "Abinash Kumar",
-        "me": false
-      },
-      {
-        "name": "James M LeBeau",
-        "me": false
-      }
-    ],
-    "journal": "Microsc. Microanal.",
-    "date": "2022",
-    "pdf": "https://doi.org/10.1017/S1431927622012193",
-    "image": "",
-    "description": "",
-    "citation": "@article{Xu2022-os,\n  title = {Towards augmented microscopy with reinforcement learning-enhanced\n               workflows},\n  author = {Xu, Michael and Kumar, Abinash and LeBeau, James M},\n  journal = {Microsc. Microanal.},\n  publisher = {Oxford University Press (OUP)},\n  volume = {28},\n  number = {6},\n  pages = {1--9},\n  abstract = {Here, we report a case study implementation of reinforcement\n               learning (RL) to automate operations in the scanning transmission\n               electron microscopy workflow. To do so, we design a virtual,\n               prototypical RL environment to test and develop a network to\n               autonomously align the electron beam position without prior\n               knowledge. Using this simulator, we evaluate the impact of\n               environment design and algorithm hyperparameters on alignment\n               accuracy and learning convergence, showing robust convergence\n               across a wide hyperparameter space. Additionally, we deploy a\n               successful model on the microscope to validate the approach and\n               demonstrate the value of designing appropriate virtual\n               environments. Consistent with simulated results, the\n               on-microscope RL model achieves convergence to the goal alignment\n               after minimal training. Overall, the results highlight that by\n               taking advantage of RL, microscope operations can be automated\n               without the need for extensive algorithm design, taking another\n               step toward augmenting electron microscopy with machine learning\n               methods.},\n  month = {5~September},\n  year = {2022},\n  doi = {10.1017/S1431927622012193}\n}",
-    "links": []
-  },
-  {
-    "key": "Tian2023-qn",
-    "title": "Tunable artificial relaxor behavior in [BaTiO₃]ₘ/[BaZrO₃]ₙ superlattices",
-    "authors": [
-      {
-        "name": "Zishen Tian",
-        "me": false
-      },
-      {
-        "name": "Michael Xu",
-        "me": true
-      },
-      {
-        "name": "Jieun Kim",
-        "me": false
-      },
-      {
-        "name": "Hao Pan",
-        "me": false
-      },
-      {
-        "name": "Djamila Lou",
-        "me": false
-      },
-      {
-        "name": "Xiaoxi Huang",
-        "me": false
-      },
-      {
-        "name": "James M LeBeau",
-        "me": false
-      },
-      {
-        "name": "Lane W Martin",
-        "me": false
-      }
-    ],
-    "journal": "Phys. Rev. Lett.",
-    "date": "2023",
-    "pdf": "https://doi.org/10.1103/PhysRevLett.130.266801",
-    "image": "",
-    "description": "",
-    "citation": "@article{Tian2023-qn,\n  title = {Tunable artificial relaxor behavior in\n              [BaTiO\\_\\{3\\}]\\_\\{m\\}/[BaZrO\\_\\{3\\}]\\_\\{n\\} superlattices},\n  author = {Tian, Zishen and Xu, Michael and Kim, Jieun and Pan, Hao and Lou,\n              Djamila and Huang, Xiaoxi and LeBeau, James M and Martin, Lane W},\n  journal = {Phys. Rev. Lett.},\n  volume = {130},\n  number = {26},\n  pages = {266801},\n  abstract = {[BaTiO\\_{3}]\\_{m}/[BaZrO\\_{3}]\\_{n} (m, n=4-12) superlattices are\n              used to demonstrate the fabrication and deterministic control of\n              an artificial relaxor. X-ray diffraction and atomic-resolution\n              imaging studies confirm the production of high-quality\n              heterostructures. With decreasing BaTiO\\_{3} layer thickness,\n              dielectric measurements reveal systematically lower\n              dielectric-maximum temperatures, while hysteresis loops and\n              third-harmonic nonlinearity studies suggest a transition from\n              ferroelectriclike to relaxorlike behavior driven by tuning the\n              random-field strength. This system provides a novel platform for\n              studying the size effect and interaction length scale of the\n              nanoscale-polar structures in relaxors.},\n  month = {30~June},\n  year = {2023},\n  doi = {10.1103/PhysRevLett.130.266801}\n}",
     "links": []
   },
   {
@@ -524,27 +374,33 @@
     "authors": [
       {
         "name": "Hyun Seok Oh",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Michael Xu",
-        "me": true
+        "me": true,
+        "equal": false
       },
       {
         "name": "Shaolou Wei",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "Felicity F Worsnop",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "James M LeBeau",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "C Cem Tasan",
-        "me": false
+        "me": false,
+        "equal": false
       }
     ],
     "journal": "Acta Mater.",
@@ -552,7 +408,62 @@
     "pdf": "https://doi.org/10.1016/j.actamat.2023.119349",
     "image": "",
     "description": "",
+    "abstract": "While the mechanically-induced martensitic transformation and transformation-induced plasticity (TRIP) effects have various known benefits, transformation of blocky martensite can also accelerate ductile damage nucleation and growth. Some complex-concentrated alloys (CCAs) with negative stacking-fault energy (SFE) demonstrate a rare faulting plasticity behavior with high strain hardening capability, that sets them apart from conventional low, positive SFE alloys which exhibit the TRIP effect. This study investigates the influence of dilute nitrogen on the TRIP mechanisms in a Co-rich CoCrNi CCA, and reveals, among other findings, that nitrogen interstitials can effectively reduce the extension of stacking faults and deformation-induced phase transformation, resulting in higher strain hardenability at early deformation levels and ductility. Thermodynamic calculations are coupled to various experimental analyses based on atom-probe tomography, scanning transmission electron microscopy, electron backscattered diffraction, electron-channeling contrast imaging, in-situ high-energy synchrotron X-ray diffraction, and stress relaxation testing, to explore the origins of the observation. This work provides insights into the future design of CCAs with desirable TRIP, faulting plasticity, and mechanical properties.",
     "citation": "@article{Oh2024-vs,\n  title = {Composition-dependent transformation-induced plasticity in\n               Co-based complex concentrated alloys},\n  author = {Oh, Hyun Seok and Xu, Michael and Wei, Shaolou and Worsnop,\n               Felicity F and LeBeau, James M and Tasan, C Cem},\n  journal = {Acta Mater.},\n  publisher = {Elsevier BV},\n  volume = {262},\n  number = {119349},\n  pages = {119349},\n  abstract = {While the mechanically-induced martensitic transformation and\n               transformation-induced plasticity (TRIP) effects have various\n               known benefits, transformation of blocky martensite can also\n               accelerate ductile damage nucleation and growth. Some\n               complex-concentrated alloys (CCAs) with negative stacking-fault\n               energy (SFE) demonstrate a rare faulting plasticity behavior with\n               high strain hardening capability, that sets them apart from\n               conventional low, positive SFE alloys which exhibit the TRIP\n               effect. This study investigates the influence of dilute nitrogen\n               on the TRIP mechanisms in a Co-rich CoCrNi CCA, and reveals,\n               among other findings, that nitrogen interstitials can effectively\n               reduce the extension of stacking faults and deformation-induced\n               phase transformation, resulting in higher strain hardenability at\n               early deformation levels and ductility. Thermodynamic\n               calculations are coupled to various experimental analyses based\n               on atom-probe tomography, scanning transmission electron\n               microscopy, electron backscattered diffraction,\n               electron-channeling contrast imaging, in-situ high-energy\n               synchrotron X-ray diffraction, and stress relaxation testing, to\n               explore the origins of the observation. This work provides\n               insights into the future design of CCAs with desirable TRIP,\n               faulting plasticity, and mechanical properties.},\n  month = {January},\n  year = {2024},\n  doi = {10.1016/j.actamat.2023.119349}\n}",
+    "links": []
+  },
+  {
+    "key": "Tian2023-qn",
+    "title": "Tunable artificial relaxor behavior in [BaTiO₃]ₘ/[BaZrO₃]ₙ superlattices",
+    "authors": [
+      {
+        "name": "Zishen Tian",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Michael Xu",
+        "me": true,
+        "equal": false
+      },
+      {
+        "name": "Jieun Kim",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Hao Pan",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Djamila Lou",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Xiaoxi Huang",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "James M LeBeau",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Lane W Martin",
+        "me": false,
+        "equal": false
+      }
+    ],
+    "journal": "Phys. Rev. Lett.",
+    "date": "2023",
+    "pdf": "https://doi.org/10.1103/PhysRevLett.130.266801",
+    "image": "",
+    "description": "",
+    "abstract": "[BaTiO₃]ₘ/[BaZrO₃]ₙ (m, n=4-12) superlattices are used to demonstrate the fabrication and deterministic control of an artificial relaxor. X-ray diffraction and atomic-resolution imaging studies confirm the production of high-quality heterostructures. With decreasing BaTiO₃ layer thickness, dielectric measurements reveal systematically lower dielectric-maximum temperatures, while hysteresis loops and third-harmonic nonlinearity studies suggest a transition from ferroelectriclike to relaxorlike behavior driven by tuning the random-field strength. This system provides a novel platform for studying the size effect and interaction length scale of the nanoscale-polar structures in relaxors.",
+    "citation": "@article{Tian2023-qn,\n  title = {Tunable artificial relaxor behavior in\n              [BaTiO\\_\\{3\\}]\\_\\{m\\}/[BaZrO\\_\\{3\\}]\\_\\{n\\} superlattices},\n  author = {Tian, Zishen and Xu, Michael and Kim, Jieun and Pan, Hao and Lou,\n              Djamila and Huang, Xiaoxi and LeBeau, James M and Martin, Lane W},\n  journal = {Phys. Rev. Lett.},\n  volume = {130},\n  number = {26},\n  pages = {266801},\n  abstract = {[BaTiO\\_{3}]\\_{m}/[BaZrO\\_{3}]\\_{n} (m, n=4-12) superlattices are\n              used to demonstrate the fabrication and deterministic control of\n              an artificial relaxor. X-ray diffraction and atomic-resolution\n              imaging studies confirm the production of high-quality\n              heterostructures. With decreasing BaTiO\\_{3} layer thickness,\n              dielectric measurements reveal systematically lower\n              dielectric-maximum temperatures, while hysteresis loops and\n              third-harmonic nonlinearity studies suggest a transition from\n              ferroelectriclike to relaxorlike behavior driven by tuning the\n              random-field strength. This system provides a novel platform for\n              studying the size effect and interaction length scale of the\n              nanoscale-polar structures in relaxors.},\n  month = {30~June},\n  year = {2023},\n  doi = {10.1103/PhysRevLett.130.266801}\n}",
     "links": []
   },
   {
@@ -561,19 +472,23 @@
     "authors": [
       {
         "name": "Michael Xu",
-        "me": true
+        "me": true,
+        "equal": false
       },
       {
         "name": "Shaolou Wei",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "C Cem Tasan",
-        "me": false
+        "me": false,
+        "equal": false
       },
       {
         "name": "James M LeBeau",
-        "me": false
+        "me": false,
+        "equal": false
       }
     ],
     "journal": "Appl. Phys. Lett.",
@@ -581,44 +496,8 @@
     "pdf": "https://doi.org/10.1063/5.0145289",
     "image": "",
     "description": "",
+    "abstract": "The presence of short-range chemical order can be a key factor in determining the mechanical behavior of metals, but directly and unambiguously determining its distribution in complex concentrated alloy systems can be challenging. Here, we directly identify and quantify chemical order in the globally single phase BCC-TiVNbHf(Al) system using aberration corrected scanning transmission electron microscopy (STEM) paired with spatial statistics methods. To overcome the difficulties of short-range order (SRO) quantification with STEM when the components of an alloy exhibit large atomic number differences and near equiatomic ratios, ``null hypothesis'' tests are used to separate experiment from a random chemical distribution. Experiment is found to deviate from both the case of an ideal random solid solution and a fully ordered structure with statistical significance. We also identify local chemical order in TiVNbHf and confirm and quantify the enhancement of SRO with the addition of Al. These results provide insight into local chemical order in the promising TiVNbHf(Al) refractory alloys while highlighting the utility of spatial statistics in characterizing nanoscale SRO in compositionally complex systems.",
     "citation": "@article{Xu2023-ot,\n  title = {Determination of short-range order in {TiVNbHf}(Al)},\n  author = {Xu, Michael and Wei, Shaolou and Tasan, C Cem and LeBeau, James M},\n  journal = {Appl. Phys. Lett.},\n  publisher = {AIP Publishing},\n  volume = {122},\n  number = {18},\n  abstract = {The presence of short-range chemical order can be a key factor in\n               determining the mechanical behavior of metals, but directly and\n               unambiguously determining its distribution in complex\n               concentrated alloy systems can be challenging. Here, we directly\n               identify and quantify chemical order in the globally single phase\n               BCC-TiVNbHf(Al) system using aberration corrected scanning\n               transmission electron microscopy (STEM) paired with spatial\n               statistics methods. To overcome the difficulties of short-range\n               order (SRO) quantification with STEM when the components of an\n               alloy exhibit large atomic number differences and near equiatomic\n               ratios, ``null hypothesis'' tests are used to separate experiment\n               from a random chemical distribution. Experiment is found to\n               deviate from both the case of an ideal random solid solution and\n               a fully ordered structure with statistical significance. We also\n               identify local chemical order in TiVNbHf and confirm and quantify\n               the enhancement of SRO with the addition of Al. These results\n               provide insight into local chemical order in the promising\n               TiVNbHf(Al) refractory alloys while highlighting the utility of\n               spatial statistics in characterizing nanoscale SRO in\n               compositionally complex systems.},\n  month = {1~May},\n  year = {2023},\n  doi = {10.1063/5.0145289}\n}",
-    "links": []
-  },
-  {
-    "key": "Sadeghi2021-il",
-    "title": "Making BaZrS₃ chalcogenide perovskite thin films by molecular beam epitaxy",
-    "authors": [
-      {
-        "name": "Ida Sadeghi",
-        "me": false
-      },
-      {
-        "name": "Kevin Ye",
-        "me": false
-      },
-      {
-        "name": "Michael Xu",
-        "me": true
-      },
-      {
-        "name": "Yifei Li",
-        "me": false
-      },
-      {
-        "name": "James M LeBeau",
-        "me": false
-      },
-      {
-        "name": "Rafael Jaramillo",
-        "me": false
-      }
-    ],
-    "journal": "Adv. Funct. Mater.",
-    "date": "2021",
-    "pdf": "https://doi.org/10.1002/adfm.202105563",
-    "image": "",
-    "description": "",
-    "citation": "@article{Sadeghi2021-il,\n  title = {Making {BaZrS}$_{3}$ chalcogenide perovskite thin films by\n               molecular beam epitaxy},\n  author = {Sadeghi, Ida and Ye, Kevin and Xu, Michael and Li, Yifei and\n               LeBeau, James M and Jaramillo, Rafael},\n  journal = {Adv. Funct. Mater.},\n  publisher = {Wiley},\n  volume = {31},\n  number = {45},\n  pages = {2105563},\n  abstract = {AbstractThe making of BaZrS3 thin films by molecular beam epitaxy\n               (MBE) is demonstrated. BaZrS3 forms in the orthorhombic\n               distorted-perovskite structure with corner-sharing ZrS6\n               octahedra. The single-step MBE process results in films smooth on\n               the atomic scale, with near-perfect BaZrS3 stoichiometry and an\n               atomically sharp interface with the LaAlO3 substrate. The films\n               grow epitaxially via two competing growth modes: buffered\n               epitaxy, with a self-assembled interface layer that relieves the\n               epitaxial strain, and direct epitaxy, with rotated-cube-on-cube\n               growth that accommodates the large lattice constant mismatch\n               between the oxide and the sulfide perovskites. This work sets the\n               stage for developing chalcogenide perovskites as a family of\n               semiconductor alloys with properties that can be tuned with\n               strain and composition in high-quality epitaxial thin films, as\n               has been long-established for other systems including Si-Ge,\n               III-Vs, and II-VIs. The methods demonstrated here also represent\n               a revival of gas-source chalcogenide MBE.},\n  month = {November},\n  year = {2021},\n  doi = {10.1002/adfm.202105563}\n}",
     "links": []
   },
   {
@@ -627,15 +506,18 @@
     "authors": [
       {
         "name": "Michael Xu",
-        "me": true
+        "me": true,
+        "equal": true
       },
       {
         "name": "Abinash Kumar",
-        "me": false
+        "me": false,
+        "equal": true
       },
       {
         "name": "James M LeBeau",
-        "me": false
+        "me": false,
+        "equal": false
       }
     ],
     "journal": "Ultramicroscopy",
@@ -643,7 +525,253 @@
     "pdf": "https://doi.org/10.1016/j.ultramic.2022.113642",
     "image": "",
     "description": "",
+    "abstract": "Analysis of nanoscale short-range chemical and/or structural order via (scanning) transmission electron microscopy (S/TEM) imaging is fundamentally limited by projection of the three dimensional sample, which averages informational along the beam direction. Extracting statistically significant spatial correlations between the structure and chemistry determined from these two-dimensional datasets thus remains challenging. Here, we apply methods commonly used in Geographic Information Systems (GIS) to determine the spatial correlation between measures of local chemistry and structure from atomic-resolution STEM imaging of a compositionally complex relaxor, Pb(Mg1/3Nb2/3)O3 (PMN). The approach is used to determine the type of ordering present and to quantify the spatial variation of chemical order, oxygen octahedral distortions, and oxygen octahedral tilts. The extent of autocorrelation and inter-feature correlation among these short-range ordered regions are then evaluated through a spatial covariance analysis, showing correlation as a function of distance. The results demonstrate that integrating GIS tools for analyzing microscopy datasets can serve to unravel subtle relationships among chemical and structural features in complex materials that can be hidden when ignoring their spatial distributions.",
     "citation": "@article{Xu2023-dl,\n  title = {{Correlating local chemical and structural order using Geographic\n               Information Systems-based spatial statistics}},\n  author = {Xu*, Michael and Kumar*, Abinash and LeBeau, James M},\n  journal = {Ultramicroscopy},\n  publisher = {Elsevier BV},\n  volume = {243},\n  number = {113642},\n  pages = {113642},\n  abstract = {Analysis of nanoscale short-range chemical and/or structural\n               order via (scanning) transmission electron microscopy (S/TEM)\n               imaging is fundamentally limited by projection of the three\n               dimensional sample, which averages informational along the beam\n               direction. Extracting statistically significant spatial\n               correlations between the structure and chemistry determined from\n               these two-dimensional datasets thus remains challenging. Here, we\n               apply methods commonly used in Geographic Information Systems\n               (GIS) to determine the spatial correlation between measures of\n               local chemistry and structure from atomic-resolution STEM imaging\n               of a compositionally complex relaxor, Pb(Mg1/3Nb2/3)O3 (PMN). The\n               approach is used to determine the type of ordering present and to\n               quantify the spatial variation of chemical order, oxygen\n               octahedral distortions, and oxygen octahedral tilts. The extent\n               of autocorrelation and inter-feature correlation among these\n               short-range ordered regions are then evaluated through a spatial\n               covariance analysis, showing correlation as a function of\n               distance. The results demonstrate that integrating GIS tools for\n               analyzing microscopy datasets can serve to unravel subtle\n               relationships among chemical and structural features in complex\n               materials that can be hidden when ignoring their spatial\n               distributions.},\n  month = {January},\n  year = {2023},\n  doi = {10.1016/j.ultramic.2022.113642}\n}",
+    "links": []
+  },
+  {
+    "key": "Xu2022-os",
+    "title": "Towards augmented microscopy with reinforcement learning-enhanced workflows",
+    "authors": [
+      {
+        "name": "Michael Xu",
+        "me": true,
+        "equal": false
+      },
+      {
+        "name": "Abinash Kumar",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "James M LeBeau",
+        "me": false,
+        "equal": false
+      }
+    ],
+    "journal": "Microsc. Microanal.",
+    "date": "2022",
+    "pdf": "https://doi.org/10.1017/S1431927622012193",
+    "image": "",
+    "description": "",
+    "abstract": "Here, we report a case study implementation of reinforcement learning (RL) to automate operations in the scanning transmission electron microscopy workflow. To do so, we design a virtual, prototypical RL environment to test and develop a network to autonomously align the electron beam position without prior knowledge. Using this simulator, we evaluate the impact of environment design and algorithm hyperparameters on alignment accuracy and learning convergence, showing robust convergence across a wide hyperparameter space. Additionally, we deploy a successful model on the microscope to validate the approach and demonstrate the value of designing appropriate virtual environments. Consistent with simulated results, the on-microscope RL model achieves convergence to the goal alignment after minimal training. Overall, the results highlight that by taking advantage of RL, microscope operations can be automated without the need for extensive algorithm design, taking another step toward augmenting electron microscopy with machine learning methods.",
+    "citation": "@article{Xu2022-os,\n  title = {Towards augmented microscopy with reinforcement learning-enhanced\n               workflows},\n  author = {Xu, Michael and Kumar, Abinash and LeBeau, James M},\n  journal = {Microsc. Microanal.},\n  publisher = {Oxford University Press (OUP)},\n  volume = {28},\n  number = {6},\n  pages = {1--9},\n  abstract = {Here, we report a case study implementation of reinforcement\n               learning (RL) to automate operations in the scanning transmission\n               electron microscopy workflow. To do so, we design a virtual,\n               prototypical RL environment to test and develop a network to\n               autonomously align the electron beam position without prior\n               knowledge. Using this simulator, we evaluate the impact of\n               environment design and algorithm hyperparameters on alignment\n               accuracy and learning convergence, showing robust convergence\n               across a wide hyperparameter space. Additionally, we deploy a\n               successful model on the microscope to validate the approach and\n               demonstrate the value of designing appropriate virtual\n               environments. Consistent with simulated results, the\n               on-microscope RL model achieves convergence to the goal alignment\n               after minimal training. Overall, the results highlight that by\n               taking advantage of RL, microscope operations can be automated\n               without the need for extensive algorithm design, taking another\n               step toward augmenting electron microscopy with machine learning\n               methods.},\n  month = {5~September},\n  year = {2022},\n  doi = {10.1017/S1431927622012193}\n}",
+    "links": []
+  },
+  {
+    "key": "Wei2021-yl",
+    "title": "Tuning mechanical metastability in FeMnCo medium entropy alloys and a peek into deformable hexagonal close-packed martensite",
+    "authors": [
+      {
+        "name": "Shaolou Wei",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Michael Xu",
+        "me": true,
+        "equal": false
+      },
+      {
+        "name": "James M LeBeau",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Cemal Cem Tasan",
+        "me": false,
+        "equal": false
+      }
+    ],
+    "journal": "Appl. Phys. Lett.",
+    "date": "2021",
+    "pdf": "https://doi.org/10.1063/5.0079981",
+    "image": "",
+    "description": "",
+    "abstract": "We report here the compositional dependency of face-centered cubic (FCC) to hexagonal close-packed (HCP) martensitic transformation in FeMnCo medium entropy alloys (MEAs) and insights into the underlying transformation mechanisms. To this end, we designed MEAs with the same Fe-to-Mn ratio and explored the phase stability therein. Higher Co content was found to facilitate the FCC-HCP transformation kinetics. In situ electron backscatter diffraction studies underpinned an FCC-HCP-(new)FCC transformation chain and its underlying atomistic mechanisms were directly explored via aberration-corrected scanning transmission electron microscopy.",
+    "citation": "@article{Wei2021-yl,\n  title = {Tuning mechanical metastability in {FeMnCo} medium entropy alloys\n               and a peek into deformable hexagonal close-packed martensite},\n  author = {Wei, Shaolou and Xu, Michael and LeBeau, James M and Tasan, Cemal\n               Cem},\n  journal = {Appl. Phys. Lett.},\n  publisher = {AIP Publishing},\n  volume = {119},\n  number = {26},\n  pages = {261905},\n  abstract = {We report here the compositional dependency of face-centered\n               cubic (FCC) to hexagonal close-packed (HCP) martensitic\n               transformation in FeMnCo medium entropy alloys (MEAs) and\n               insights into the underlying transformation mechanisms. To this\n               end, we designed MEAs with the same Fe-to-Mn ratio and explored\n               the phase stability therein. Higher Co content was found to\n               facilitate the FCC-HCP transformation kinetics. In situ electron\n               backscatter diffraction studies underpinned an FCC-HCP-(new)FCC\n               transformation chain and its underlying atomistic mechanisms were\n               directly explored via aberration-corrected scanning transmission\n               electron microscopy.},\n  month = {27~December},\n  year = {2021},\n  doi = {10.1063/5.0079981}\n}",
+    "links": []
+  },
+  {
+    "key": "Sadeghi2021-il",
+    "title": "Making BaZrS₃ chalcogenide perovskite thin films by molecular beam epitaxy",
+    "authors": [
+      {
+        "name": "Ida Sadeghi",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Kevin Ye",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Michael Xu",
+        "me": true,
+        "equal": false
+      },
+      {
+        "name": "Yifei Li",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "James M LeBeau",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Rafael Jaramillo",
+        "me": false,
+        "equal": false
+      }
+    ],
+    "journal": "Adv. Funct. Mater.",
+    "date": "2021",
+    "pdf": "https://doi.org/10.1002/adfm.202105563",
+    "image": "",
+    "description": "",
+    "abstract": "The making of BaZrS3 thin films by molecular beam epitaxy (MBE) is demonstrated. BaZrS3 forms in the orthorhombic distorted-perovskite structure with corner-sharing ZrS6 octahedra. The single-step MBE process results in films smooth on the atomic scale, with near-perfect BaZrS3 stoichiometry and an atomically sharp interface with the LaAlO3 substrate. The films grow epitaxially via two competing growth modes: buffered epitaxy, with a self-assembled interface layer that relieves the epitaxial strain, and direct epitaxy, with rotated-cube-on-cube growth that accommodates the large lattice constant mismatch between the oxide and the sulfide perovskites. This work sets the stage for developing chalcogenide perovskites as a family of semiconductor alloys with properties that can be tuned with strain and composition in high-quality epitaxial thin films, as has been long-established for other systems including Si-Ge, III-Vs, and II-VIs. The methods demonstrated here also represent a revival of gas-source chalcogenide MBE.",
+    "citation": "@article{Sadeghi2021-il,\n  title = {Making {BaZrS}$_{3}$ chalcogenide perovskite thin films by\n               molecular beam epitaxy},\n  author = {Sadeghi, Ida and Ye, Kevin and Xu, Michael and Li, Yifei and\n               LeBeau, James M and Jaramillo, Rafael},\n  journal = {Adv. Funct. Mater.},\n  publisher = {Wiley},\n  volume = {31},\n  number = {45},\n  pages = {2105563},\n  abstract = {AbstractThe making of BaZrS3 thin films by molecular beam epitaxy\n               (MBE) is demonstrated. BaZrS3 forms in the orthorhombic\n               distorted-perovskite structure with corner-sharing ZrS6\n               octahedra. The single-step MBE process results in films smooth on\n               the atomic scale, with near-perfect BaZrS3 stoichiometry and an\n               atomically sharp interface with the LaAlO3 substrate. The films\n               grow epitaxially via two competing growth modes: buffered\n               epitaxy, with a self-assembled interface layer that relieves the\n               epitaxial strain, and direct epitaxy, with rotated-cube-on-cube\n               growth that accommodates the large lattice constant mismatch\n               between the oxide and the sulfide perovskites. This work sets the\n               stage for developing chalcogenide perovskites as a family of\n               semiconductor alloys with properties that can be tuned with\n               strain and composition in high-quality epitaxial thin films, as\n               has been long-established for other systems including Si-Ge,\n               III-Vs, and II-VIs. The methods demonstrated here also represent\n               a revival of gas-source chalcogenide MBE.},\n  month = {November},\n  year = {2021},\n  doi = {10.1002/adfm.202105563}\n}",
+    "links": []
+  },
+  {
+    "key": "Boebinger2018-ok",
+    "title": "Avoiding fracture in a conversion battery material through reaction with larger ions",
+    "authors": [
+      {
+        "name": "Matthew G Boebinger",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "David Yeh",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Michael Xu",
+        "me": true,
+        "equal": false
+      },
+      {
+        "name": "B Casey Miles",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Baolin Wang",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Marc Papakyriakou",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "John A Lewis",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Neha P Kondekar",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Francisco Javier Quintero Cortes",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Sooyeon Hwang",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Xiahan Sang",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Dong Su",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Raymond R Unocic",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Shuman Xia",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Ting Zhu",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Matthew T McDowell",
+        "me": false,
+        "equal": false
+      }
+    ],
+    "journal": "Joule",
+    "date": "2018",
+    "pdf": "https://doi.org/10.1016/j.joule.2018.05.015",
+    "image": "",
+    "description": "",
+    "abstract": "",
+    "citation": "@article{Boebinger2018-ok,\n  title = {Avoiding fracture in a conversion battery material through\n               reaction with larger ions},\n  author = {Boebinger, Matthew G and Yeh, David and Xu, Michael and Miles, B\n               Casey and Wang, Baolin and Papakyriakou, Marc and Lewis, John A\n               and Kondekar, Neha P and Cortes, Francisco Javier Quintero and\n               Hwang, Sooyeon and Sang, Xiahan and Su, Dong and Unocic, Raymond\n               R and Xia, Shuman and Zhu, Ting and McDowell, Matthew T},\n  journal = {Joule},\n  publisher = {Elsevier BV},\n  volume = {2},\n  number = {9},\n  pages = {1783--1799},\n  month = {September},\n  year = {2018},\n  doi = {10.1016/j.joule.2018.05.015}\n}",
+    "links": []
+  },
+  {
+    "key": "Boebinger2017-gj",
+    "title": "Distinct nanoscale reaction pathways in a sulfide material for sodium and lithium batteries",
+    "authors": [
+      {
+        "name": "Matthew G Boebinger",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Michael Xu",
+        "me": true,
+        "equal": false
+      },
+      {
+        "name": "Xuetian Ma",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Hailong Chen",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Raymond R Unocic",
+        "me": false,
+        "equal": false
+      },
+      {
+        "name": "Matthew T McDowell",
+        "me": false,
+        "equal": false
+      }
+    ],
+    "journal": "J. Mater. Chem. A Mater. Energy Sustain.",
+    "date": "2017",
+    "pdf": "https://doi.org/10.1039/c6ta09195d",
+    "image": "",
+    "description": "",
+    "abstract": "Copper sulfide is found to exhibit excellent cycle life in Na-ion batteries, and multiscale in situ techniques (TEM and X-ray diffraction) are used to reveal unique aspects of the electrochemical reaction of sodium with this material.",
+    "citation": "@article{Boebinger2017-gj,\n  title = {Distinct nanoscale reaction pathways in a sulfide material for\n               sodium and lithium batteries},\n  author = {Boebinger, Matthew G and Xu, Michael and Ma, Xuetian and Chen,\n               Hailong and Unocic, Raymond R and McDowell, Matthew T},\n  journal = {J. Mater. Chem. A Mater. Energy Sustain.},\n  publisher = {Royal Society of Chemistry (RSC)},\n  volume = {5},\n  number = {23},\n  pages = {11701--11709},\n  abstract = {Copper sulfide is found to exhibit excellent cycle life in Na-ion\n               batteries, and multiscale in situ techniques (TEM and X-ray\n               diffraction) are used to reveal unique aspects of the\n               electrochemical reaction of sodium with this material.},\n  year = {2017},\n  doi = {10.1039/c6ta09195d}\n}",
     "links": []
   }
 ]
