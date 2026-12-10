@@ -1,0 +1,182 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@theme {
+  --font-nunito: 'Nunito', sans-serif;
+}
+
+@layer base {
+  main {
+    @apply bg-neutral-100;
+    @apply dark:bg-zinc-800;
+    font-family: 'Nunito', sans-serif;
+  }
+  body {
+    @apply tracking-wide;
+    @apply bg-neutral-100;
+    @apply dark:bg-zinc-800;
+    @apply dark:text-zinc-300;
+  }
+  h1 {
+    /* @apply font-bold; */
+    @apply text-3xl;
+    @apply my-2;
+    @apply lowercase;
+  }
+  h2 {
+    @apply font-bold;
+    @apply text-2xl;
+    @apply my-2;
+    @apply lowercase;
+  }
+  h1, h2 {
+    @apply mb-6;
+    @apply mt-4;
+  }
+  h3 {
+    @apply font-bold;
+    @apply text-lg;
+    @apply my-2;
+    @apply lowercase;
+  }
+  h4 {
+    @apply font-bold;
+    @apply text-lg;
+    @apply my-1;
+    @apply lowercase;
+  }
+  p, ul, ol {
+      @apply mt-4;
+      @apply mb-8;
+  }
+  a {
+    @apply text-blue-800;
+    @apply dark:text-blue-300;
+  }
+  a:hover {
+    @apply text-gray-900;
+    @apply dark:text-gray-200;
+    @apply border-b-2;
+    @apply border-slate-200;
+  }
+  code {
+      @apply text-base;
+      @apply rounded-md;
+      @apply px-1;
+      @apply py-1;
+      @apply bg-stone-300;
+      @apply dark:bg-stone-600;
+  }
+  pre {
+    overflow: auto;
+    @apply px-2;
+    @apply mx-2;
+    @apply max-w-full;
+    @apply mb-6;
+  }
+  pre code {
+    /* @apply bg-transparent; */
+    @apply bg-inherit;
+    @apply dark:bg-inherit;
+    @apply text-sm;
+  }
+  li {
+      @apply list-disc;
+  }
+  ul, ol {
+      @apply pl-10;
+  }
+  hr {
+      @apply w-8/12;
+      @apply mx-auto;
+      @apply my-10;
+      @apply h-0.5;
+      @apply dark:border-zinc-500
+  }
+  dt {
+    font-variant-caps: all-small-caps;
+    @apply font-bold;
+  }
+  dd {
+    @apply mb-4;
+    @apply ml-8;
+  }
+  img {
+    @apply mx-auto;
+    @apply dark:brightness-[.8];
+    @apply dark:contrast-125;
+  }
+  img.main-image {
+    @apply dark:brightness-100;
+    @apply dark:contrast-100;
+  }
+  figure {
+    @apply sm:mx-6;
+    @apply md:mx-12;
+  }
+  figcaption {
+    @apply text-center;
+  }
+  blockquote {
+    @apply bg-slate-200;
+    @apply dark:bg-slate-700;
+    @apply my-8;
+    @apply sm:mx-0;
+    @apply md:mx-4;
+    @apply lg:mx-8;
+    @apply py-2;
+    @apply border-l-4;
+    @apply border-slate-400;
+    @apply pl-4;
+    @apply pr-2;
+    @apply italic;
+    @apply font-serif;
+    @apply text-lg;
+    @apply after:content-[close-quote];
+    @apply after:text-5xl;
+    @apply before:text-5xl;
+    @apply before:text-slate-400;
+    @apply after:text-slate-400;
+    @apply after:leading-[.1em];
+    @apply before:leading-[.1em];
+    @apply before:mr-1;
+    @apply after:mr-1;
+    @apply after:align-[-.4em];
+    @apply before:align-[-.4em];
+    @apply before:content-[open-quote];
+  }
+  blockquote p {
+    @apply inline;
+  }
+  .isso-comment-footer {
+    display: inline-flex;
+  }
+}
+
+@layer components {
+  .nav-active {
+    @apply font-bold;
+    @apply text-zinc-900;
+    @apply dark:text-zinc-100;
+  }
+  nav a::before {
+    content: attr(data-text);
+    font-weight: bold;
+    display: block;
+    height: 0;
+    visibility: hidden;
+    overflow: hidden;
+    pointer-events: none;
+  }
+}
+
+@layer base {
+  #isso-thread h4 {
+    @apply dark:text-zinc-400;
+  }
+  #isso-thread input, #isso-thread .textarea {
+    @apply dark:bg-zinc-700;
+  }
+}
+

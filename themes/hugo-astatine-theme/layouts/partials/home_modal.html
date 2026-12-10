@@ -1,0 +1,51 @@
+<script>
+ function openModal(win) {
+     const scrollbarWidth = window.innerWidth - document.documentElement.clientWidth;
+     win.classList.remove("hidden");
+     document.body.classList.add("overflow-hidden");
+     document.body.style.paddingRight = scrollbarWidth + "px";
+     document.querySelector("nav").style.paddingRight = scrollbarWidth + "px";
+ }
+ function closeModal(win) {
+     win.classList.add("hidden");
+     document.body.classList.remove("overflow-hidden");
+     document.body.style.paddingRight = "";
+     document.querySelector("nav").style.paddingRight = "";
+ }
+ var list = document.getElementsByClassName("open-modal");
+ for (let item of list) {
+     var id = item.attributes["data-target"].textContent;
+     var modWin = document.getElementById(id);
+     var closeButton = document.getElementById(id.replace("open", "close"));
+
+     item.addEventListener('click', (e) => { e.stopPropagation(); openModal(modWin); });
+     closeButton.addEventListener('click', (e) => { e.stopPropagation(); closeModal(modWin); });
+     // Close when clicking the backdrop (not the inner content box)
+     modWin.addEventListener('click', (e) => { if (e.target === modWin) closeModal(modWin); });
+ }
+ var clipboardCopyButtons = document.getElementsByClassName("modal-copy-citation");
+ for (let button of clipboardCopyButtons) {
+     let citation_id = button.id.replace("#copy-", "");
+     let citation_text = document.getElementById(citation_id);
+     button.addEventListener('click', function (clicked) {
+        return function () {
+            if (!clicked) {
+                var last = this.innerHTML;
+                navigator.clipboard
+                         .writeText(citation_text.innerHTML)
+                         .then(() => {
+                             this.innerHTML = "Copied!";
+                             this.disabled = true;
+                         },
+                               () => {this.innerHTML = "Error copying!";});
+                clicked = true;
+                setTimeout(function () {
+                    this.innerHTML = last;
+                    this.disabled = false;
+                    clicked = false;
+                }.bind(this), 1000);
+            }
+        };
+     }(false), this);
+ }
+</script>

@@ -1,0 +1,36 @@
+# Per-entry extras keyed by BibTeX cite key. These fields have no BibTeX
+# equivalent and are merged into data/publications.json by
+# scripts/bib_to_data.py (run: make pubs).
+#
+# me_author: substring matched against every author name to bold you.
+#            Set it to your name as it appears in the bib file.
+#
+# Per entry, under [entries."<cite key>"] (key must match the bib exactly):
+#   image       path relative to /static/ (shown on the publication card)
+#   description short blurb shown on the card
+#   me          extra name spellings to bold for this entry, e.g. ["Xu, M"]
+#   links       extra named links beyond the DOI/URL already in the .bib
+#
+# Example:
+# [entries."Taheri-Mousavi2025-fa"]
+# image = "img/taheri2025.png"
+# links = [
+#   { name = "ResearchGate", url = "https://www.researchgate.net/..." },
+# ]
+
+me_author = "Xu, Michael"
+
+# [entries."Zhu2025-vw"]
+# image = "img/zhu2025.png"
+
+# [entries."Xu2024-xe"]
+# image = "img/xu2024_jvst.png"
+
+# [entries."Xu2023-ot"]
+# image = "img/xu2023_apl.png"
+
+# [entries."Xu2023-dl"]
+# image = "img/xu2023_ultramic.png"
+
+# [entries."Xu2022-os"]
+# image = "img/xu2022_micro.png"
